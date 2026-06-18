@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ══════════════════ MÉTRIQUES VISIBLES ══════════════════ -->
+        <TextView style="@style/SectionTitle" android:text="📊 Métriques affichées" />
+
+        <androidx.cardview.widget.CardView style="@style/SettingsCard">
+            <LinearLayout style="@style/CardContent">
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="FPS" />
+                    <Switch android:id="@+id/switchFps" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Température CPU" />
+                    <Switch android:id="@+id/switchCpuTemp" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Utilisation CPU (%)" />
+                    <Switch android:id="@+id/switchCpuUsage" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Température GPU" />
+                    <Switch android:id="@+id/switchGpuTemp" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="RAM disponible" />
+                    <Switch android:id="@+id/switchRam" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Niveau batterie" />
+                    <Switch android:id="@+id/switchBatteryLevel" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+                <View style="@style/Divider" />
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Température batterie" />
+                    <Switch android:id="@+id/switchBatteryTemp" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ══════════════════ APPARENCE ══════════════════ -->
+        <TextView style="@style/SectionTitle" android:text="🎨 Apparence" />
+
+        <androidx.cardview.widget.CardView style="@style/SettingsCard">
+            <LinearLayout style="@style/CardContent">
+
+                <!-- Taille du texte -->
+                <TextView style="@style/SettingsLabel" android:text="Taille du texte" android:layout_marginBottom="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekTextSize" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="30" android:min="8" android:progress="12" />
+                    <TextView android:id="@+id/tvTextSizeValue" android:layout_width="52dp" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textAlignment="center" android:text="12 sp" />
+                </LinearLayout>
+
+                <View style="@style/Divider" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+
+                <!-- Opacité fond -->
+                <TextView style="@style/SettingsLabel" android:text="Opacité du fond" android:layout_marginBottom="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekBgOpacity" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="255" android:progress="170" />
+                    <TextView android:id="@+id/tvBgOpacityValue" android:layout_width="52dp" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textAlignment="center" android:text="67%" />
+                </LinearLayout>
+
+                <View style="@style/Divider" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+
+                <!-- Orientation -->
+                <TextView style="@style/SettingsLabel" android:text="Disposition" android:layout_marginBottom="8dp"/>
+                <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radioVertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vertical" android:checked="true" android:textColor="@color/text_primary" android:layout_marginEnd="24dp"/>
+                    <RadioButton android:id="@+id/radioHorizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Horizontal" android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ══════════════════ COULEURS ══════════════════ -->
+        <TextView style="@style/SectionTitle" android:text="🖌 Couleurs" />
+
+        <androidx.cardview.widget.CardView style="@style/SettingsCard">
+            <LinearLayout style="@style/CardContent">
+
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur FPS" />
+                    <Button android:id="@+id/btnColorFps" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur CPU" />
+                    <Button android:id="@+id/btnColorCpu" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur GPU" />
+                    <Button android:id="@+id/btnColorGpu" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur RAM" />
+                    <Button android:id="@+id/btnColorRam" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur Batterie" />
+                    <Button android:id="@+id/btnColorBattery" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+                <View style="@style/Divider" />
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Couleur fond" />
+                    <Button android:id="@+id/btnColorBg" android:layout_width="40dp" android:layout_height="40dp" android:text="" android:backgroundTint="@null" android:background="@drawable/color_circle" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ══════════════════ COMPORTEMENT ══════════════════ -->
+        <TextView style="@style/SectionTitle" android:text="⚙ Comportement" />
+
+        <androidx.cardview.widget.CardView style="@style/SettingsCard">
+            <LinearLayout style="@style/CardContent">
+
+                <!-- Intervalle de rafraîchissement -->
+                <TextView style="@style/SettingsLabel" android:text="Intervalle de rafraîchissement" android:layout_marginBottom="8dp"/>
+                <Spinner android:id="@+id/spinnerRefreshRate" android:layout_width="match_parent" android:layout_height="48dp" />
+
+                <View style="@style/Divider" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+
+                <!-- Démarrer au boot -->
+                <LinearLayout style="@style/SettingsRow">
+                    <TextView style="@style/SettingsLabel" android:text="Démarrer au boot" />
+                    <Switch android:id="@+id/switchStartOnBoot" style="@style/SettingsSwitch" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ══════════════════ SEUILS D'ALERTE ══════════════════ -->
+        <TextView style="@style/SectionTitle" android:text="⚠ Seuils d'alerte (rouge)" />
+
+        <androidx.cardview.widget.CardView style="@style/SettingsCard">
+            <LinearLayout style="@style/CardContent">
+
+                <!-- CPU -->
+                <TextView style="@style/SettingsLabel" android:text="Température CPU critique" android:layout_marginBottom="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekCpuTempWarn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="120" android:min="50" android:progress="80" />
+                    <TextView android:id="@+id/tvCpuTempWarnValue" android:layout_width="52dp" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textAlignment="center" android:text="80°C" />
+                </LinearLayout>
+
+                <View style="@style/Divider" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+
+                <!-- GPU -->
+                <TextView style="@style/SettingsLabel" android:text="Température GPU critique" android:layout_marginBottom="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekGpuTempWarn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="120" android:min="50" android:progress="85" />
+                    <TextView android:id="@+id/tvGpuTempWarnValue" android:layout_width="52dp" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textAlignment="center" android:text="85°C" />
+                </LinearLayout>
+
+                <View style="@style/Divider" android:layout_marginTop="12dp" android:layout_marginBottom="12dp"/>
+
+                <!-- FPS bas -->
+                <TextView style="@style/SettingsLabel" android:text="FPS trop bas" android:layout_marginBottom="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekFpsWarn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="120" android:min="5" android:progress="30" />
+                    <TextView android:id="@+id/tvFpsWarnValue" android:layout_width="52dp" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textAlignment="center" android:text="30 FPS" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Reset -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="🔄 Réinitialiser les paramètres"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="32dp" />
+
+    </LinearLayout>
+</ScrollView>

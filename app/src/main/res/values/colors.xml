@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0F0F0F</color>
+    <color name="card_background">#1A1A1A</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="accent">#00C896</color>
+    <color name="colorPrimary">#00C896</color>
+    <color name="colorPrimaryVariant">#009B74</color>
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorSecondary">#4D96FF</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorSurface">#1A1A1A</color>
+    <color name="colorOnSurface">#FFFFFF</color>
+    <color name="colorBackground">#0F0F0F</color>
+    <color name="colorOnBackground">#FFFFFF</color>
+    <color name="colorError">#FF6B6B</color>
+    <color name="colorOnError">#000000</color>
+</resources>
